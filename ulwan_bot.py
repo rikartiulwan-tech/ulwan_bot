@@ -1,7 +1,7 @@
 groq
 pyTelegramBot
 
-mport os
+import os
 import telebot
 from groq import Groq
 BOT_TOKEN = os.environ.get("8649741497:AAFlBGxCak-lpBR24Ph701sLjoYujfi56z8")
